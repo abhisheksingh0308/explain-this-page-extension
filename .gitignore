@@ -1,0 +1,9 @@
+# build output
+.dist/
+# node (if you later add tooling)
+node_modules/
+# OS junk
+.DS_Store
+Thumbs.db
+# editor
+.vscode/
