@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Analytics Dashboard</title>
+  <link rel="stylesheet" href="analytics.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <header>
+      <h1>Local Analytics Dashboard</h1>
+      <div class="controls">
+        <label class="toggle-switch">
+          <input type="checkbox" id="analyticsEnabledToggle">
+          <span class="slider"></span>
+        </label>
+        <span>Enable Analytics</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="kpi-cards">
+        <div class="card">
+          <h3>Total Requests</h3>
+          <p id="totalRequests">0</p>
+        </div>
+        <div class="card">
+          <h3>Success Rate</h3>
+          <p id="successRate">0%</p>
+        </div>
+        <div class="card">
+          <h3>Avg Latency</h3>
+          <p id="avgLatency">0 ms</p>
+        </div>
+      </div>
+
+      <div class="button-row">
+        <button id="clearDataButton">Clear Data</button>
+        <button id="exportCsvButton">Export CSV</button>
+      </div>
+      
+      <div class="charts-grid">
+        <div class="chart-container">
+          <canvas id="byActionChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <canvas id="byModeChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <canvas id="byDomainChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <canvas id="byHourChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <canvas id="errorsChart"></canvas>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="analytics.js"></script>
+</body>
+</html>
